@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+</head>
+<body>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-12 pb-3">
+                <h1>Ejercicio Semana 3</h1>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-12 col-md d-flex">
+                <button 
+                    type="button" 
+                    class="btn btn-outline-primary boton-posicion"
+                    
+                    >
+                        Cambiar de Posicion
+                </button>
+            </div>
+        </div>
+        <hr>
+        <div class="row">
+            <div class="col-12 col-md ">
+                <div class="mb-3">
+                    <label for="valornumerico" class="form-label">
+                        <h4>Valor</h4>
+                    </label>
+                    <input type="number" class="form-control" id="valornumerico" placeholder="123..">
+                </div>
+                <button 
+                    type="button" 
+                    class="btn btn-outline-primary raiz-cuadrada mb-2"
+                    
+                    >
+                        Raiz Cuadrada
+                </button>
+                <div class="resultado pb-3">
+                    <label for="resultado" class="form-label">
+                        <h4>Resultado</h4>
+                    </label>
+                    <input type="number" class="form-control" id="resultado" disabled>
+                </div>
+            </div>
+            <hr>
+            <button 
+                    type="button" 
+                    class="btn btn-outline-primary pulsaciones mb-2"
+                    
+                    >
+                        Contar pulsaciones
+                </button>
+                <div class="resultado">
+                    <label for="pulsaciones" class="form-label">
+                        <h4>Pulsaciones</h4>
+                    </label>
+                    <input type="number" class="form-control" id="pulsaciones" disabled>
+                </div>
+
+        </div>
+        
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

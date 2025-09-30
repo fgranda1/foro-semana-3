@@ -31,7 +31,7 @@ document.querySelector(".raiz-cuadrada")
             const valor = document.querySelector("#valornumerico").value;
             let resultado = document.querySelector("#resultado");
             resultado.value = Math.sqrt(valor)
-            contadorDeClics += 1
+    
 
         })
 
